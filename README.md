@@ -26,6 +26,6 @@ python -m http.server 8000
 
 This project follows the [0RWX](https://0rwx.com/) framework at level **EXECUTE (AI:X)**, which 0RWX calls AI made. Claude, by Anthropic, did most of the making here: the code, the page layouts and much of the writing, all built on my design system. I set the direction, chose what goes in and what gets thrown out, and curated the rest.
 
-I'm neither anti-AI nor pro-AI. I'm pro user choice, and this disclosure is here so you can make yours. If you hate generative AI with the passion of a thousand suns, this project isn't for you. If you're a far-right techbro chud, this project isn't for you either.
+I'm not anti-AI, and I'm not pro-AI either. I'm pro choice: you get to decide what you're comfortable with, and this disclosure is here to help you do that. If generative AI really isn't your thing, that's fair, and this project probably isn't for you. And if you're bringing far-right politics along, this isn't the place for you either.
 
 The AI:X badge in `assets/img/0rwx-ai-x-dark.svg` is 0RWX's official artwork, released into the public domain (CC0) by Namtao Productions.
