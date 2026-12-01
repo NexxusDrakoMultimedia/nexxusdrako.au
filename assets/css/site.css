@@ -194,6 +194,12 @@ p:last-child { margin-bottom: 0; }
 .contact-item .nd-icon { color: var(--accent); }
 .contact-item dt, .contact-item .label { color: var(--ink-muted); }
 .contact-item a { color: var(--ink); overflow-wrap: anywhere; }
+.business-card { margin: var(--space-6) 0 0; }
+.business-card .label { color: var(--ink-muted); }
+.business-card figcaption { margin-bottom: var(--space-4); }
+.business-card figcaption p { margin: var(--space-2) 0 0; max-width: 65ch; }
+.business-card-sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-4); }
+.business-card-sides img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--line); }
 
 /* Long-form pages (privacy, licensing) */
 .prose { max-width: 720px; }
