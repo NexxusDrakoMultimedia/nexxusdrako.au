@@ -28,4 +28,4 @@ This project follows the [0RWX](https://0rwx.com/) framework at level **EXECUTE 
 
 I'm not anti-AI, and I'm not pro-AI either. I'm pro choice: you get to decide what you're comfortable with, and this disclosure is here to help you do that. If generative AI really isn't your thing, that's fair, and this project probably isn't for you. And if you're bringing far-right politics along, this isn't the place for you either.
 
-The AI:X badge in `assets/img/0rwx-ai-x-dark.svg` is 0RWX's official artwork, released into the public domain (CC0) by Namtao Productions.
+The AI:X badge in `assets/img/0rwx-ai-x-dark.svg` is 0RWX's official artwork, released into the public domain (CC0) by [Namtao Productions](https://www.namtao.com/).
