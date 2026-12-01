@@ -2,7 +2,7 @@
 
 The Nexxus Drako Multimedia website ([nexxusdrako.au](https://nexxusdrako.au/)), hosted on Cloudflare Workers (static assets).
 
-Plain static HTML and CSS with no build step. Styling follows the Nexxus Drako Multimedia design system: the colour, type, spacing and radius tokens and the `nd-*` component classes live in `assets/css/site.css`, and the brand icon set is the sprite in `assets/icons.svg`.
+Plain static HTML and CSS with no build step. Styling follows the Nexxus Drako Multimedia design system: the colour, type, spacing and radius tokens and the `nd-*` component classes live in `assets/css/site.css`, and the brand icon set is the sprite in `assets/icons.svg`. Headings use Orbitron and body text Exo 2 (both from Google Fonts); code uses the design system's `mono` stack (Iosevka Term Slab, Nerd Font build first), which only renders where it's installed locally and otherwise falls back to the system monospace.
 
 - `index.html`: home
 - `about/system/`: the system members' profiles

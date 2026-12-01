@@ -24,6 +24,8 @@
   /* Type */
   --font-display: "HK Modular", "Orbitron", sans-serif;
   --font-sans: "Exo 2", system-ui, sans-serif;
+  /* Iosevka Term Slab isn't on Google Fonts or self-hosted here, so it shows only where it's installed locally. */
+  --font-mono: "IosevkaTermSlab Nerd Font Mono", "IosevkaTermSlab Nerd Font", "Iosevka Term Slab", ui-monospace, monospace;
 
   /* Spacing */
   --space-1: 4px;
@@ -68,6 +70,8 @@ p:last-child { margin-bottom: 0; }
 .heading { font-size: 24px; line-height: 30px; letter-spacing: 0.03em; }
 .body-sm { font-size: 14px; line-height: 20px; }
 .label { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.code, code, kbd, samp, pre { font-family: var(--font-mono); font-size: 14px; line-height: 20px; font-weight: 400; }
+pre { margin: 0; padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-md); overflow-x: auto; }
 .muted { color: var(--ink-muted); }
 
 /* Icon */
