@@ -246,6 +246,8 @@ p:last-child { margin-bottom: 0; }
 .statement p { font-size: 14px; line-height: 20px; color: var(--ink-muted); }
 .flags { display: flex; flex-wrap: wrap; gap: var(--space-4); margin: 0 0 var(--space-4); }
 .flags img { display: block; height: 48px; width: auto; }
+.statement .flag-credit { margin: calc(-1 * var(--space-2)) 0 var(--space-4); font-size: 12px; line-height: 16px; color: var(--ink-muted); }
+.statement .flag-credit a { color: inherit; }
 .footer-base { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; justify-content: space-between; margin-top: var(--space-10); padding-top: var(--space-6); border-top: 1px solid var(--line); }
 .footer-base img { display: block; width: 180px; height: auto; }
 .footer-copy { margin: 0; font-size: 14px; line-height: 20px; }
