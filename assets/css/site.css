@@ -198,6 +198,7 @@ p:last-child { margin-bottom: 0; }
 .business-card .label { color: var(--ink-muted); }
 .business-card figcaption { margin-bottom: var(--space-4); }
 .business-card figcaption p { margin: var(--space-2) 0 0; max-width: 65ch; }
+.prose .business-card-sides { margin: 0 0 var(--space-4); }
 .business-card-sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-4); }
 .business-card-sides img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--line); }
 
