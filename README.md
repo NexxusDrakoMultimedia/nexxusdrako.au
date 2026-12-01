@@ -21,3 +21,11 @@ Paths are root-absolute, so preview locally from the repo root:
 ```bash
 python -m http.server 8000
 ```
+
+## AI usage disclosure
+
+This project follows the [0RWX](https://0rwx.com/) framework at level **EXECUTE (AI:X)**, which 0RWX calls AI made. Claude, by Anthropic, did most of the making here: it ported the site from my old hand-made VIPsite site, hosted by VentraIP, and rebuilt it on my design system. Since then I've added features and copy, and I decide what goes in and what gets thrown out.
+
+I'm not anti-AI, and I'm not pro-AI either. I'm pro choice: you get to decide what you're comfortable with, and this disclosure is here to help you do that. If generative AI really isn't your thing, that's fair, and this project probably isn't for you. And if you're bringing far-right politics along, this isn't the place for you either.
+
+The AI:X badge in `assets/img/0rwx-ai-x-dark.svg` is 0RWX's official artwork, released into the public domain (CC0) by Namtao Productions.
