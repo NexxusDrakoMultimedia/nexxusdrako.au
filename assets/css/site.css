@@ -152,6 +152,7 @@ pre { margin: 0; padding: var(--space-4); border: 1px solid var(--line); border-
 .stat { border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-4); }
 .stat-value { display: block; font-family: var(--font-display); font-size: 40px; line-height: 44px; letter-spacing: 0.02em; color: var(--accent); }
 .stat-label { display: block; margin-top: var(--space-1); }
+.stats-source { margin: var(--space-4) 0 0; }
 
 /* Button */
 .nd-btn { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; padding: 10px var(--space-4); border: 2px solid transparent; border-radius: var(--radius-md); background: none; cursor: pointer; }
