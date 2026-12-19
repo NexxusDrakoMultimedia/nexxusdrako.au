@@ -141,6 +141,10 @@ pre { margin: 0; padding: var(--space-4); border: 1px solid var(--line); border-
 .link-group[open] > .link-group-title::after { transform: rotate(-135deg); }
 .link-group-title:hover, .link-group-title:focus-visible { color: var(--accent); }
 .link-group > .link-list { margin: var(--space-2) 0 var(--space-3); }
+.tag-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: var(--space-2); margin: var(--space-2) 0 var(--space-4); }
+.tag-list > div { border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-2) var(--space-4); }
+.tag-list dt { color: var(--ink-muted); font-size: 12px; }
+.tag-list dd { margin: 0; overflow-wrap: anywhere; user-select: all; }
 .feature { margin: 0; border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; }
 .feature img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .feature figcaption { padding: var(--space-4); }
