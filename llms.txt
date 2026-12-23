@@ -10,7 +10,7 @@ PGP public key: https://nexxusdrako.au/pgp-key.txt
 - [Home](https://nexxusdrako.au/): Pyra Drake, indie game developer in Brisbane making Kitsu's Destiny, mods and board games, plus electronic music as Itavrnai Protocol. Links to every profile and project.
 - [About](https://nexxusdrako.au/about/): About Pyra Drake, aka Nexxus Drako: game developer, musician and streamer.
 - [The Itavrnai System](https://nexxusdrako.au/about/system/): The eleven alters, one body, behind Nexxus Drako Multimedia's music, worldbuilding, game dev and graphic design.
-- [Games and mods](https://nexxusdrako.au/games/): Kitsu's Destiny on Steam and itch.io, LMASTER, LMAST Realism, Motorsport Manager Revamped, Vyvrael-Chess, AI IDE and more.
+- [Games and mods](https://nexxusdrako.au/games/): Kitsu's Destiny on Steam and itch.io, LMASTER, LMAST Realism, Motorsport Manager Revamped, Vyvræl (Vyvrael) chess engine, AI IDE and more.
 - [Board games](https://nexxusdrako.au/board-games/): Cunning, a trick-taking card game, Conquest Metagame, and King and Ace Cricket, played with a standard deck.
 - [Music licensing](https://nexxusdrako.au/music-licensing/): Where to get performance and communication licences for Itavrnai Protocol music, and how to enquire about sync or compilation use.
 
