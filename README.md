@@ -16,6 +16,8 @@ Google Analytics runs in Consent Mode v2 (advanced): storage is denied by defaul
 
 SEO lives in each page's `<head>` (there is no shared template, so keep the 8 indexable pages and `404.html` in step): title, description, canonical, Open Graph and Twitter tags, and one JSON-LD `@graph` (Person, Organization, WebSite, a page node and, on subpages, a `BreadcrumbList`; the homepage adds the albums, the Itavrnai Protocol `MusicGroup` and the games, and the games, board games and archive pages add an `ItemList`). Shared nodes use the same `@id` on every page and on the lc and kac subdomains, so keep them in step. `sitemap.xml` is hand-maintained, so add new pages to it and update `<lastmod>`. `robots.txt` allows all crawlers, AI training included, and `llms.txt` gives AI tools a short map of the site (update it when pages change).
 
+The bios, names, pronouns and groups on `about/system/`, and the member list on `about/`, come from PluralKit, so edit them there. `.github/workflows/pluralkit-sync.yml` checks the public PluralKit API once a day and opens a pull request when something has changed. It can also be run by hand from the Actions tab. New members need a card, avatar and alt text added by hand first.
+
 Paths are root-absolute, so preview locally from the repo root:
 
 ```bash

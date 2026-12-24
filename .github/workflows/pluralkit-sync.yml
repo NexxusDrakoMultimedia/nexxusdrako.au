@@ -1,0 +1,78 @@
+name: PluralKit sync
+
+on:
+  schedule:
+    - cron: "43 19 * * *" # 5:43 am in Brisbane
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: pluralkit-sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BASE: ${{ github.event.repository.default_branch }}
+      BRANCH: pluralkit-sync
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Update the pages from PluralKit
+        run: |
+          python3 .github/scripts/sync_pluralkit.py > "$RUNNER_TEMP/notes.md"
+          cat "$RUNNER_TEMP/notes.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or update the pull request
+        run: |
+          if git diff --quiet; then
+            echo "The site already matches PluralKit."
+            exit 0
+          fi
+
+          # Leave the branch alone if it already proposes these changes, so that
+          # daily runs don't overwrite edits made to the pull request.
+          marker="PluralKit-Sync: $(git diff -- . ':!sitemap.xml' | git hash-object --stdin)"
+          if git fetch --depth=20 origin "$BRANCH" 2>/dev/null &&
+             git log --format=%B FETCH_HEAD | grep -qxF "$marker"; then
+            echo "The branch already has these changes."
+            declined=$(gh pr list --head "$BRANCH" --state closed --json number,headRefOid,mergedAt \
+              --jq ".[] | select(.mergedAt == null and .headRefOid == \"$(git rev-parse FETCH_HEAD)\") | .number")
+            if [ -n "$declined" ]; then
+              echo "These changes were declined by closing their pull request."
+              exit 0
+            fi
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git switch -C "$BRANCH"
+            git commit -am "Sync the system pages with PluralKit" -m "$marker"
+            git push --force origin "$BRANCH"
+          fi
+
+          {
+            echo "PluralKit has changed, so this updates the system pages to match. Merge it to publish."
+            echo
+            echo "A later PluralKit change replaces this branch, including any edits made to it by hand."
+            if [ -s "$RUNNER_TEMP/notes.md" ]; then
+              echo
+              echo "Needs a look:"
+              echo
+              cat "$RUNNER_TEMP/notes.md"
+            fi
+          } > "$RUNNER_TEMP/body.md"
+
+          number=$(gh pr list --head "$BRANCH" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --head "$BRANCH" --base "$BASE" \
+              --title "Sync the system pages with PluralKit" --body-file "$RUNNER_TEMP/body.md"
+          fi
