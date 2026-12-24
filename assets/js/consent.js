@@ -6,6 +6,7 @@
   var GA_ID = 'G-ZBM5KQLBLN';
   var KEY = 'nd-analytics-consent';
   var banner = null;
+  var opener = null;
 
   function read() {
     try { return localStorage.getItem(KEY); } catch (e) { return null; }
@@ -56,6 +57,7 @@
   function choose(value) {
     write(value);
     if (banner) { banner.remove(); banner = null; }
+    if (opener) { opener.focus(); opener = null; }
     gtag('consent', 'update', consentState(value));
     if (value === 'denied') clearAnalyticsCookies();
   }
@@ -90,7 +92,8 @@
     if (saved !== 'granted' && saved !== 'denied') showBanner();
 
     document.addEventListener('click', function (e) {
-      if (e.target.closest('[data-cookie-settings]')) showBanner();
+      var btn = e.target.closest('[data-cookie-settings]');
+      if (btn) { opener = btn; showBanner(); }
     });
   }
 
