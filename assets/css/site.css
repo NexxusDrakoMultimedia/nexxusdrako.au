@@ -102,8 +102,7 @@ pre { margin: 0; padding: var(--space-4); border: 1px solid var(--line); border-
 .js .site-nav.is-open { display: block; }
 .js .site-nav ul { flex-direction: column; flex-wrap: nowrap; gap: 0; }
 .js .site-nav li + li { border-top: 1px solid var(--line); }
-.js .site-nav a, .js .site-nav .link-button { display: block; width: 100%; padding: var(--space-2) 0; text-align: left; }
-.site-nav .link-button { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; }
+.js .site-nav a { display: block; width: 100%; padding: var(--space-2) 0; text-align: left; }
 .site-nav a { display: inline-block; padding: var(--space-2) 0; color: var(--ink); text-decoration: none; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
 .site-nav a:hover { color: var(--accent); text-decoration: underline; }
 .site-nav a[aria-current="page"] { color: var(--accent); }
@@ -266,14 +265,12 @@ pre { margin: 0; padding: var(--space-4); border: 1px solid var(--line); border-
 .footer-base img { display: block; width: 180px; height: auto; }
 .footer-copy { margin: 0; font-size: 14px; line-height: 20px; }
 
-/* Cookie consent banner and footer "Cookie settings" button */
+/* Cookie consent banner */
 .cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--surface-brand); border-top: 2px solid var(--accent); padding: var(--space-4) 0; box-shadow: 0 -4px 24px rgb(0 0 0 / 0.6); }
 .cookie-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-6); }
 .cookie-inner > div:first-child { flex: 1 1 360px; }
 .cookie-inner .heading { margin: 0 0 var(--space-1); }
 .cookie-actions { display: flex; gap: var(--space-2); }
-.link-button { background: none; border: 0; padding: 0; font: inherit; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-.link-button:hover { color: var(--accent); }
 
 /* Projects filter chips (assets/js/projects-filter.js) */
 .filter-bar { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-6); }
